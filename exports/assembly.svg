@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<text x="24" y="34" fill="#e2e8f0" font-family="DejaVu Sans" font-size="20">FoamLab — схема сборки геодезического иглу (freq=2)</text>
+<polygon points="745.1,692.6 653.2,696.6 701.8,596.5" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="700.1" y="661.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">31</text>
+<polygon points="653.2,696.6 545.4,692.6 584.3,596.5" fill="#f472b6" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="594.3" y="661.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">34</text>
+<polygon points="653.2,696.6 584.3,596.5 701.8,596.5" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="646.4" y="629.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">32</text>
+<polygon points="584.3,596.5 545.4,692.6 472.9,624.6" fill="#38bdf8" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="534.2" y="637.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">30</text>
+<polygon points="780.3,624.6 745.1,692.6 701.8,596.5" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="742.4" y="637.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">43</text>
+<polygon points="701.8,596.5 584.3,596.5 628.0,522.4" fill="#fbbf24" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="638.0" y="571.8" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">33</text>
+<polygon points="472.9,624.6 545.4,692.6 472.9,683.3" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="497.0" y="666.8" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">14</text>
+<polygon points="780.3,624.6 780.3,683.3 745.1,692.6" fill="#f472b6" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="768.6" y="666.8" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">40</text>
+<polygon points="628.0,522.4 584.3,596.5 521.4,524.5" fill="#fbbf24" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="577.9" y="547.8" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">27</text>
+<polygon points="711.4,524.5 701.8,596.5 628.0,522.4" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="680.4" y="547.8" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">44</text>
+<polygon points="584.3,596.5 472.9,624.6 521.4,524.5" fill="#f472b6" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="526.2" y="581.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">28</text>
+<polygon points="711.4,524.5 780.3,624.6 701.8,596.5" fill="#38bdf8" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="731.2" y="581.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">42</text>
+<polygon points="410.0,670.0 472.9,624.6 472.9,683.3" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="451.9" y="659.3" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">13</text>
+<polygon points="790.0,670.0 780.3,683.3 780.3,624.6" fill="#fbbf24" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="783.5" y="659.3" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">39</text>
+<polygon points="628.0,522.4 521.4,524.5 600.0,480.0" fill="#fbbf24" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="583.1" y="508.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">15</text>
+<polygon points="711.4,524.5 628.0,522.4 600.0,480.0" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="646.5" y="508.9" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">25</text>
+<polygon points="521.4,524.5 472.9,624.6 438.4,570.1" fill="#60a5fa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="477.5" y="573.1" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">29</text>
+<polygon points="761.6,570.1 780.3,624.6 711.4,524.5" fill="#60a5fa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="751.1" y="573.1" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">41</text>
+<polygon points="438.4,570.1 472.9,624.6 410.0,670.0" fill="#38bdf8" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="440.4" y="621.5" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">12</text>
+<polygon points="761.6,570.1 790.0,670.0 780.3,624.6" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="777.3" y="621.5" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">38</text>
+<polygon points="600.0,480.0 521.4,524.5 488.6,508.1" fill="#f472b6" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="536.7" y="504.2" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">16</text>
+<polygon points="521.4,524.5 438.4,570.1 488.6,508.1" fill="#60a5fa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="482.8" y="534.2" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">17</text>
+<polygon points="761.6,570.1 711.4,524.5 678.6,508.1" fill="#60a5fa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="717.2" y="534.2" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">23</text>
+<polygon points="678.6,508.1 711.4,524.5 600.0,480.0" fill="#38bdf8" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="663.3" y="504.2" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">24</text>
+<polygon points="438.4,570.1 410.0,670.0 419.7,598.0" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="422.7" y="612.7" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">1</text>
+<polygon points="761.6,570.1 727.1,598.0 790.0,670.0" fill="#60a5fa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="759.6" y="612.7" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">35</text>
+<polygon points="438.4,570.1 419.7,598.0 488.6,508.1" fill="#f472b6" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="448.9" y="558.7" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">4</text>
+<polygon points="761.6,570.1 678.6,508.1 727.1,598.0" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="722.5" y="558.7" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">19</text>
+<polygon points="600.0,480.0 488.6,508.1 572.0,494.4" fill="#38bdf8" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="553.5" y="494.1" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">18</text>
+<polygon points="678.6,508.1 600.0,480.0 572.0,494.4" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="616.9" y="494.1" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">26</text>
+<polygon points="419.7,598.0 410.0,670.0 419.7,656.7" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="416.5" y="641.6" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">2</text>
+<polygon points="727.1,598.0 727.1,656.7 790.0,670.0" fill="#38bdf8" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="748.1" y="641.6" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">36</text>
+<polygon points="419.7,598.0 498.2,553.5 488.6,508.1" fill="#60a5fa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="468.8" y="553.2" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">5</text>
+<polygon points="678.6,508.1 615.7,553.5 727.1,598.0" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="673.8" y="553.2" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="488.6,508.1 498.2,553.5 572.0,494.4" fill="#38bdf8" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="519.6" y="518.6" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">6</text>
+<polygon points="678.6,508.1 572.0,494.4 615.7,553.5" fill="#f472b6" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="622.1" y="518.6" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">22</text>
+<polygon points="419.7,598.0 419.7,656.7 454.9,647.4" fill="#fbbf24" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="431.4" y="634.0" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">3</text>
+<polygon points="727.1,598.0 654.6,647.4 727.1,656.7" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="703.0" y="634.0" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">37</text>
+<polygon points="615.7,553.5 572.0,494.4 498.2,553.5" fill="#f472b6" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="562.0" y="533.8" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">10</text>
+<polygon points="419.7,598.0 454.9,647.4 498.2,553.5" fill="#a78bfa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="457.6" y="599.6" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">7</text>
+<polygon points="727.1,598.0 615.7,553.5 654.6,647.4" fill="#fbbf24" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="665.8" y="599.6" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">21</text>
+<polygon points="546.8,643.4 615.7,553.5 498.2,553.5" fill="#fbbf24" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="553.6" y="583.5" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">9</text>
+<polygon points="654.6,647.4 615.7,553.5 546.8,643.4" fill="#34d399" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="605.7" y="614.7" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">8</text>
+<polygon points="546.8,643.4 498.2,553.5 454.9,647.4" fill="#60a5fa" fill-opacity="0.55" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="499.9" y="614.7" fill="#0f172a" font-size="9" text-anchor="middle" font-weight="bold">11</text>
+<text x="24" y="736" fill="#94a3b8" font-family="DejaVu Sans" font-size="14">Панелей: 44 · площадь 52.5 м² · высота 3.0 м · демонстрационная модель, не для проживания</text>
+</svg>

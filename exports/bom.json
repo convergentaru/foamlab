@@ -1,0 +1,81 @@
+{
+  "stats": {
+    "frequency": 2,
+    "radius_m": 3.0,
+    "diameter_m": 6.0,
+    "height_m": 3.0,
+    "panel_count": 44,
+    "triangle_panels": 44,
+    "quad_panels": 0,
+    "surface_area_m2": 52.5,
+    "panel_area_min_m2": 0.627,
+    "panel_area_max_m2": 1.489,
+    "panel_area_mean_m2": 1.193,
+    "edge_count": 72,
+    "edge_total_m": 119.92
+  },
+  "assumptions": {
+    "currency": "RUB",
+    "waste_pct": 10,
+    "xps_rub_m2": 700,
+    "batten_rub_m": 180,
+    "glue_rub_m2": 120,
+    "glue_rub_l": 450,
+    "coating_rub_m2": 350,
+    "fasteners_rub": 8000,
+    "labor_rub_hour": 1200,
+    "crew": 2,
+    "assembly_hours": 8,
+    "xps_density_kg_m3": 30
+  },
+  "items": [
+    {
+      "name": "XPS/пенополистирол 50 мм (с запасом)",
+      "qty": 57.75,
+      "unit": "м²",
+      "unit_price": 700,
+      "sum": 40425
+    },
+    {
+      "name": "Соединительные планки (алюминий/ПВХ)",
+      "qty": 119.9,
+      "unit": "м.п.",
+      "unit_price": 180,
+      "sum": 21586
+    },
+    {
+      "name": "Клеевая пена/клей для пенополистирола",
+      "qty": 7.9,
+      "unit": "л",
+      "unit_price": 450,
+      "sum": 3544
+    },
+    {
+      "name": "Защитное огнестойкое покрытие (штукатурка/СФП)",
+      "qty": 55.12,
+      "unit": "м²",
+      "unit_price": 350,
+      "sum": 19294
+    },
+    {
+      "name": "Крепёж (саморезы, шайбы, стяжки)",
+      "qty": 1,
+      "unit": "компл.",
+      "unit_price": 8000,
+      "sum": 8000
+    },
+    {
+      "name": "Работа сборки (оценка)",
+      "qty": 16,
+      "unit": "чел·ч",
+      "unit_price": 1200,
+      "sum": 19200
+    }
+  ],
+  "materials_total_rub": 92849,
+  "labor_total_rub": 19200,
+  "total_rub": 112049,
+  "total_per_m2_rub": 2134,
+  "weight_kg": 86.6,
+  "note": "Плановые допущения для демонстрации. Цены уточняются у поставщиков; это не смета и не оферта."
+}

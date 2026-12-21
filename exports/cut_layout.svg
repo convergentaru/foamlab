@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="24" y="28" font-family="DejaVu Sans" font-size="18" fill="#0f172a">FoamLab — раскладка панелей для резки (нумерация = номер детали)</text>
+<polygon points="30.0,94.2 98.9,94.2 54.8,30.0" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="64.4" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№1</text>
+<text x="30.0" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="116.9,63.7 194.7,63.7 136.3,30.0" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="155.8" y="50.9" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№2</text>
+<text x="116.9" y="75.7" font-family="DejaVu Sans" font-size="9" fill="#475569">0.74 м²</text>
+<polygon points="212.7,86.8 251.7,86.8 251.7,30.0" fill="#fef3c7" stroke="#334155" stroke-width="1"/>
+<text x="232.2" y="62.4" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№3</text>
+<text x="212.7" y="98.8" font-family="DejaVu Sans" font-size="9" fill="#475569">0.63 м²</text>
+<polygon points="269.7,94.2 338.5,94.2 294.5,30.0" fill="#fce7f3" stroke="#334155" stroke-width="1"/>
+<text x="304.1" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№4</text>
+<text x="269.7" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="356.5,97.4 434.4,97.4 395.5,30.0" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="395.5" y="67.7" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№5</text>
+<text x="356.5" y="109.4" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="452.4,86.8 530.3,86.8 491.3,30.0" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="491.3" y="62.4" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№6</text>
+<text x="452.4" y="98.8" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="548.3,94.2 617.1,94.2 592.3,30.0" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="582.7" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№7</text>
+<text x="548.3" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="635.1,94.2 704.0,94.2 660.0,30.0" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="669.6" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№8</text>
+<text x="635.1" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="722.0,97.4 799.9,97.4 760.9,30.0" fill="#fef3c7" stroke="#334155" stroke-width="1"/>
+<text x="760.9" y="67.7" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№9</text>
+<text x="722.0" y="109.4" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="817.9,94.2 886.7,94.2 861.9,30.0" fill="#fce7f3" stroke="#334155" stroke-width="1"/>
+<text x="852.3" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№10</text>
+<text x="817.9" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="904.7,86.8 982.6,86.8 943.7,30.0" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="943.7" y="62.4" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№11</text>
+<text x="904.7" y="98.8" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="1000.6,94.2 1069.5,94.2 1025.4,30.0" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="1035.0" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№12</text>
+<text x="1000.6" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="1087.5,63.7 1165.3,63.7 1145.9,30.0" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="1126.4" y="50.9" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№13</text>
+<text x="1087.5" y="75.7" font-family="DejaVu Sans" font-size="9" fill="#475569">0.74 м²</text>
+<polygon points="1183.3,62.1 1252.2,62.1 1205.4,30.0" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="1217.8" y="50.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№14</text>
+<text x="1183.3" y="74.1" font-family="DejaVu Sans" font-size="9" fill="#475569">0.63 м²</text>
+<polygon points="1270.2,94.2 1339.1,94.2 1295.0,30.0" fill="#fef3c7" stroke="#334155" stroke-width="1"/>
+<text x="1304.6" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№15</text>
+<text x="1270.2" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="1357.1,97.4 1434.9,97.4 1396.0,30.0" fill="#fce7f3" stroke="#334155" stroke-width="1"/>
+<text x="1396.0" y="67.7" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№16</text>
+<text x="1357.1" y="109.4" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="1452.9,94.2 1521.8,94.2 1497.0,30.0" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="1487.4" y="66.1" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№17</text>
+<text x="1452.9" y="106.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="30.0,206.2 107.9,206.2 68.9,149.4" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="68.9" y="181.8" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№18</text>
+<text x="30.0" y="218.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="125.9,213.7 194.7,213.7 150.7,149.4" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="160.3" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№19</text>
+<text x="125.9" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="212.7,216.9 290.6,216.9 251.7,149.4" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="251.7" y="187.2" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№20</text>
+<text x="212.7" y="228.9" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="308.6,206.2 386.5,206.2 347.5,149.4" fill="#fef3c7" stroke="#334155" stroke-width="1"/>
+<text x="347.5" y="181.8" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№21</text>
+<text x="308.6" y="218.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="404.5,213.7 473.3,213.7 448.5,149.4" fill="#fce7f3" stroke="#334155" stroke-width="1"/>
+<text x="438.9" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№22</text>
+<text x="404.5" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="491.3,213.7 560.2,213.7 516.2,149.4" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="525.8" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№23</text>
+<text x="491.3" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="578.2,216.9 656.1,216.9 617.1,149.4" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="617.1" y="187.2" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№24</text>
+<text x="578.2" y="228.9" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="674.1,213.7 742.9,213.7 718.1,149.4" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="708.5" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№25</text>
+<text x="674.1" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="760.9,206.2 838.8,206.2 799.9,149.4" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="799.9" y="181.8" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№26</text>
+<text x="760.9" y="218.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="856.8,213.7 925.7,213.7 881.6,149.4" fill="#fef3c7" stroke="#334155" stroke-width="1"/>
+<text x="891.2" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№27</text>
+<text x="856.8" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="943.7,216.9 1021.5,216.9 982.6,149.4" fill="#fce7f3" stroke="#334155" stroke-width="1"/>
+<text x="982.6" y="187.2" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№28</text>
+<text x="943.7" y="228.9" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="1039.5,206.2 1117.4,206.2 1078.5,149.4" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="1078.5" y="181.8" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№29</text>
+<text x="1039.5" y="218.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="1135.4,213.7 1204.3,213.7 1179.5,149.4" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="1169.9" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№30</text>
+<text x="1135.4" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="1222.3,213.7 1291.1,213.7 1247.1,149.4" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="1256.7" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№31</text>
+<text x="1222.3" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="1309.1,216.9 1387.0,216.9 1348.1,149.4" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="1348.1" y="187.2" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№32</text>
+<text x="1309.1" y="228.9" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="1405.0,206.2 1482.9,206.2 1444.0,149.4" fill="#fef3c7" stroke="#334155" stroke-width="1"/>
+<text x="1444.0" y="181.8" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№33</text>
+<text x="1405.0" y="218.2" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="1500.9,213.7 1569.8,213.7 1544.9,149.4" fill="#fce7f3" stroke="#334155" stroke-width="1"/>
+<text x="1535.3" y="185.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№34</text>
+<text x="1500.9" y="225.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="30.0,333.1 98.9,333.1 54.8,268.9" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="64.4" y="305.0" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№35</text>
+<text x="30.0" y="345.1" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="116.9,336.3 155.8,336.3 155.8,268.9" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="136.3" y="306.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№36</text>
+<text x="116.9" y="348.3" font-family="DejaVu Sans" font-size="9" fill="#475569">0.74 м²</text>
+<polygon points="173.8,301.0 242.7,301.0 195.8,268.9" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="208.2" y="288.9" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№37</text>
+<text x="173.8" y="313.0" font-family="DejaVu Sans" font-size="9" fill="#475569">0.63 м²</text>
+<polygon points="260.7,333.1 329.5,333.1 285.5,268.9" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="295.1" y="305.0" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№38</text>
+<text x="260.7" y="345.1" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="347.5,307.8 415.0,307.8 415.0,268.9" fill="#fef3c7" stroke="#334155" stroke-width="1"/>
+<text x="381.2" y="292.3" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№39</text>
+<text x="347.5" y="319.8" font-family="DejaVu Sans" font-size="9" fill="#475569">0.74 м²</text>
+<polygon points="433.0,325.7 471.9,325.7 471.9,268.9" fill="#fce7f3" stroke="#334155" stroke-width="1"/>
+<text x="452.4" y="301.3" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№40</text>
+<text x="433.0" y="337.7" font-family="DejaVu Sans" font-size="9" fill="#475569">0.63 м²</text>
+<polygon points="489.9,333.1 558.8,333.1 514.7,268.9" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="524.3" y="305.0" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№41</text>
+<text x="489.9" y="345.1" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="576.8,336.3 654.6,336.3 615.7,268.9" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="615.7" y="306.6" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№42</text>
+<text x="576.8" y="348.3" font-family="DejaVu Sans" font-size="9" fill="#475569">1.49 м²</text>
+<polygon points="672.6,333.1 741.5,333.1 716.7,268.9" fill="#ede9fe" stroke="#334155" stroke-width="1"/>
+<text x="707.1" y="305.0" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№43</text>
+<text x="672.6" y="345.1" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+<polygon points="759.5,325.7 837.4,325.7 798.4,268.9" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="798.4" y="301.3" font-family="DejaVu Sans" font-size="11" fill="#0f172a" text-anchor="middle">№44</text>
+<text x="759.5" y="337.7" font-family="DejaVu Sans" font-size="9" fill="#475569">1.25 м²</text>
+</svg>
